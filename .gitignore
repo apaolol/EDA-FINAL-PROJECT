@@ -1,0 +1,9 @@
+*.md
+
+# DS311 lesson notebooks
+/Topic[5-9]_*.ipynb
+/Topic1[01]_*.ipynb
+
+# Local Spotify datasets
+/charts_songs_daily.csv
+/ph_spotify_daily_charts_18cols.csv
